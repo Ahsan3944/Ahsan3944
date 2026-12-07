@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">Ahsan | UltraOP</title><desc id="desc">Minecraft developer and content creator. Orange and graphite portfolio banner with animated voxel artwork.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171C24"/><stop offset="1" stop-color="#0B0F15"/></linearGradient>
+ <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFB65D"/><stop offset="1" stop-color="#FF7628"/></linearGradient>
+ <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#35404E" stroke-width="1" opacity=".24"/></pattern>
+ <clipPath id="clip"><rect x="1" y="1" width="1198" height="388" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="390" fill="url(#bg)"/><rect x="700" width="500" height="390" fill="url(#grid)"/>
+<rect x="0" y="0" width="1200" height="6" fill="url(#orange)"/>
+<path d="M730 0L610 390" stroke="#FF913C" opacity=".13" stroke-width="2"/>
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="54" y="66" font-size="19" font-weight="700" letter-spacing="3" fill="#FFAC5E">ULTRAOP / DEVELOPER PORTFOLIO</text>
+ <text x="50" y="156" font-size="76" font-weight="800" letter-spacing="-2" fill="#F8FAFC">Ahsan <tspan fill="#FF913C">| UltraOP</tspan></text>
+ <text x="54" y="208" font-size="29" font-weight="600" fill="#E1E7EF">Minecraft developer &amp; content creator</text>
+ <text x="54" y="252" font-size="21" fill="#A7B2C2">Building tools for games, servers and cinematic workflows.</text>
+ <g font-size="17" font-weight="700" fill="#D7DFE9">
+ <rect x="54" y="287" width="142" height="42" rx="9" fill="#242D38" stroke="#3D4858"/><text x="125" y="314" text-anchor="middle">MINECRAFT</text>
+ <rect x="208" y="287" width="172" height="42" rx="9" fill="#242D38" stroke="#3D4858"/><text x="294" y="314" text-anchor="middle">MOTION CAPTURE</text>
+ <rect x="392" y="287" width="147" height="42" rx="9" fill="#242D38" stroke="#3D4858"/><text x="465" y="314" text-anchor="middle">CREATOR TOOLS</text>
+ </g>
+ <text x="54" y="361" font-size="17" fill="#9DA9BB" letter-spacing="1">DESIGN / DEVELOP / CREATE</text>
+</g>
+<g transform="translate(986 188)">
+ <path d="M-163 54L0-40 163 54 0 148Z" fill="#10161E" stroke="#414C5D" stroke-width="1.5"/>
+ <path d="M-163 54L0 148 163 54M-122 78L41-16M-81 101L82 7M-40 125L123 31M-122 31L41 125M-81 7L82 101M-40-16L123 78" stroke="#3D4758" fill="none" opacity=".6"/>
+ <g transform="translate(-84 16)"><path d="M-45 0L0-26 45 0 0 26Z" fill="#A54A21"/><path d="M-45 0L0 26V78L-45 52Z" fill="#5C2A18"/><path d="M45 0L0 26V78L45 52Z" fill="#793B22"/></g>
+ <g transform="translate(84 16)"><path d="M-45 0L0-26 45 0 0 26Z" fill="#394656"/><path d="M-45 0L0 26V78L-45 52Z" fill="#222C39"/><path d="M45 0L0 26V78L45 52Z" fill="#2D3949"/></g>
+ <g><animateTransform attributeName="transform" type="translate" values="0,-47;0,-58;0,-47" dur="5s" repeatCount="indefinite"/>
+ <path d="M-70 0L0-41 70 0 0 41Z" fill="#FFB469"/><path d="M-70 0L0 41V122L-70 81Z" fill="#B95520"/><path d="M70 0L0 41V122L70 81Z" fill="#F58232"/>
+ <path d="M-70 0L0-41 70 0 0 41Z M0 41V122" stroke="#FFE0B5" stroke-width="1.6" fill="none" opacity=".7"/>
+ <path d="M-24 15L0 1 24 15 0 29Z" fill="#FFE5BE" opacity=".85"/>
+ </g>
+</g>
+<circle cx="1123" cy="60" r="5" fill="#FF913C"/><circle cx="1123" cy="60" r="11" fill="none" stroke="#FF913C" opacity=".45"><animate attributeName="r" values="8;17;8" dur="3s" repeatCount="indefinite"/></circle>
+</g><rect x="1" y="1" width="1198" height="388" rx="24" fill="none" stroke="#394350" stroke-width="2"/>
+</svg>
