@@ -130,6 +130,22 @@ A virtual server network architecture with a central hub and isolated server gro
 
 </div>
 
+<details>
+<summary>Accessible activity data (text table)</summary>
+
+| Public project | Sampled commits | Latest sampled commit (UTC) |
+| :--- | ---: | :--- |
+| [Motion Capture](https://github.com/Ahsan3944/Motion-Capture-Mocap-/commits/main/) | 30 | 2026-09-22 |
+| [AuraReplay](https://github.com/Ahsan3944/AuraReplay/commits/main/) | 30 | 2026-09-11 |
+| [NameTag-Core](https://github.com/Ahsan3944/NameTag-Core/commits/main/) | 30 | 2026-09-23 |
+| [Minecraft Motion Tools](https://github.com/Ahsan3944/mocap-offset-calculator/commits/main/) | 7 | 2026-11-26 |
+| [WallCanvas](https://github.com/Ahsan3944/WallCanvas/commits/main/) | 30 | 2026-09-11 |
+| [ServerSwitch](https://github.com/Ahsan3944/ServerSwitch/commits/main/) | 30 | 2026-09-19 |
+
+Data sampled on 2026-12-07. Counts represent at most 30 recent default-branch commits per project, not total contributions.
+
+</details>
+
 ## Connect & collaborate
 
 For technical questions, feedback or bug reports, please use the relevant repository's issue tracker. For gaming content and creator collaborations, connect through [UltraOP Live](https://www.youtube.com/@UltraOpLive) or [Instagram @ultraopp](https://www.instagram.com/ultraopp/).
