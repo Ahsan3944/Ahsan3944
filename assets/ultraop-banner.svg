@@ -27,7 +27,7 @@
 <circle cx="60" cy="350" r="5" fill="#FF913C"/><text x="75" y="355" font-size="15" letter-spacing="1.6" fill="#A3B1C2">DESIGN / DEVELOP / CREATE</text>
 </g>
 <!-- isometric studio platform -->
-<g stroke-linejoin="round" stroke-linecap="round">
+<g stroke-linejoin="round" stroke-linecap="round" transform="translate(103 5) scale(.89)">
 <path d="M722 285L938 163 1170 294 954 416Z" fill="#060A10" opacity=".6"/>
 <path d="M730 274L941 156 1164 282 953 400Z" fill="#354251" stroke="#566575"/>
 <path d="M730 274L953 400V413L730 287Z" fill="#17212B"/>
