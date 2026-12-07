@@ -2,10 +2,11 @@
 
 <img src="./assets/ultraop-banner.svg" alt="Ahsan | UltraOP — Minecraft developer and content creator" width="100%"/>
 
-[![YouTube](https://img.shields.io/badge/YouTube-UltraOP_Live-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@UltraOpLive)
-[![Instagram](https://img.shields.io/badge/Instagram-%40ultraopp-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ultraopp/)
-[![GitHub](https://img.shields.io/badge/GitHub-Projects-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ahsan3944?tab=repositories)
-[![Website](https://img.shields.io/badge/Website-UltraOP-FF8A35?style=for-the-badge&logoColor=white)](https://ultraop.in)
+[![YouTube: UltraOP Live](./assets/social-youtube.svg)](https://www.youtube.com/@UltraOpLive)
+[![Instagram: @ultraopp](./assets/social-instagram.svg)](https://www.instagram.com/ultraopp/)
+[![GitHub: Projects](./assets/social-github.svg)](https://github.com/Ahsan3944?tab=repositories)
+[![Website: UltraOP](./assets/social-website.svg)](https://ultraop.in)
+
 
 [YouTube](https://www.youtube.com/@UltraOpLive) · [Instagram](https://www.instagram.com/ultraopp/) · [Website](https://ultraop.in)
 
