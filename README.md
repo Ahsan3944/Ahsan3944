@@ -3,8 +3,11 @@
 <img src="./assets/ultraop-banner.svg" alt="Ahsan | UltraOP — Minecraft developer and content creator" width="100%"/>
 
 [![YouTube](https://img.shields.io/badge/YouTube-UltraOP_Live-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@UltraOpLive)
+[![Instagram](https://img.shields.io/badge/Instagram-%40ultraopp-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ultraopp/)
 [![GitHub](https://img.shields.io/badge/GitHub-Projects-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ahsan3944?tab=repositories)
 [![Website](https://img.shields.io/badge/Website-UltraOP-FF8A35?style=for-the-badge&logoColor=white)](https://ultraop.in)
+
+[YouTube](https://www.youtube.com/@UltraOpLive) · [Instagram](https://www.instagram.com/ultraopp/) · [Website](https://ultraop.in)
 
 [About](#about-me) · [Projects](#featured-projects) · [Tech stack](#technology--tools) · [Activity](#development-activity)
 
@@ -118,16 +121,18 @@ A virtual server network architecture with a central hub and isolated server gro
 <div align="center">
 
 <a href="https://github.com/Ahsan3944#year-list">
-<img width="100%" alt="Recent public GitHub contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=Ahsan3944&amp;bg_color=10161e&amp;color=dae1ea&amp;line=ff913c&amp;point=ffcf9e&amp;area=true&amp;hide_border=true&amp;custom_title=Recent%20development%20activity"/>
+<img width="100%" alt="3D chart of recent commit history across six selected public projects, sampled on December 7, 2026" src="./assets/development-activity.svg"/>
 </a>
 
-[View GitHub contributions and repositories](https://github.com/Ahsan3944)
+<sub>Snapshot of up to 30 latest default-branch commits per selected public repository (all authors), as of 7 Dec 2026. Not a live or complete personal contribution count.</sub>
+
+[View live GitHub contribution calendar →](https://github.com/Ahsan3944#year-list) · [Explore repositories →](https://github.com/Ahsan3944?tab=repositories)
 
 </div>
 
 ## Connect & collaborate
 
-For technical questions, feedback or bug reports, please use the relevant repository's issue tracker. For gaming content and creator collaborations, connect through [UltraOP Live](https://www.youtube.com/@UltraOpLive).
+For technical questions, feedback or bug reports, please use the relevant repository's issue tracker. For gaming content and creator collaborations, connect through [UltraOP Live](https://www.youtube.com/@UltraOpLive) or [Instagram @ultraopp](https://www.instagram.com/ultraopp/).
 
 ---
 
